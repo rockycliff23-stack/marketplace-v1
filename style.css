@@ -1,0 +1,28 @@
+body {
+  background-color: #111;
+color: white;
+font-family: Arial;
+padding: 20px;
+}
+input {
+display: block;
+margin: 10px 0;
+padding: 10px;
+width: 300px;
+background: #222;
+color: white;
+border: 1px solid purple;
+}
+button {
+padding: 10px 20px;
+background: purple;
+color: white;
+border: none;
+margin-top: 10px;
+}
+div.card {
+border: 1px solid purple;
+padding: 15px;
+margin: 10px 0;
+width: 300px;
+}
