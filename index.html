@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My marketplace
+</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>My marketplace</h1>
+<p>Buy and sell anything</p>
+<input id="productName" placeholder="product name">
+<input id="productPrice" placeholder="price ()">
+<button onclick="addProduct()">Add product</button>
+<div id="productList"></div>
+<script>
+  let products = [];
+  function addProduct() {
+    let name = document.getElementById("productName").value;
+    let price = document.getElementById("productPrice").value;
+    products.push({name: name, price: price});
+    displayProducts();
+  }
+  function displayProducts() {
+    let list = document.getElementById("productList");
+    list.innerHTML = "";
+    products.forEach(function(p) {
+  list.innerHTML += "<div><h3>" + p.name + "</h3><p>" + p.price + "</p><button onclick='deleteProduct(" + products.indexOf(p) + ")'>Delete</button></div>";
+    });
+  }
+  function deleteProduct(index) {
+products.splice(index, 1);
+displayProducts();
+}
+  </script>
+</body>
+</html>
